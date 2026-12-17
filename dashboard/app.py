@@ -48,7 +48,7 @@ st.markdown("""
 @st.cache_resource
 def get_engine():
     # Menggunakan 127.0.0.1 seperti di script import
-    engine = create_engine('mysql+pymysql://root:@127.0.0.1:3306/chicago_crime_db')
+    engine = create_engine('mysql+pymysql://root:@127.0.0.1:3307/chicago_crime_db')
     return engine
 
 engine = get_engine()
